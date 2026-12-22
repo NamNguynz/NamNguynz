@@ -42,7 +42,7 @@
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NamNguynz&layout=compact&hide_border=true&title_color=9b7bb5&text_color=77718c" alt="Most used languages" />
 
-<img src="./profile_assets/divider.svg" alt="Cute pastel divider" width="90%" />
+<img src="./divider.svg" alt="Cute pastel divider" width="90%" />
 
 ### 💌 Thanks for visiting!
 
