@@ -26,7 +26,7 @@
 ![Git](https://img.shields.io/badge/Git-F6B7A8?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-8B91B7?style=for-the-badge&logo=github&logoColor=white)
 
-<img src="./profile_assets/divider.svg" alt="Cute pastel divider" width="90%" />
+<img src="./divider.svg" alt="Cute pastel divider" width="90%" />
 
 ### 🧸 Featured little project
 
