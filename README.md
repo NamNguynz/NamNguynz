@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile_assets/banner.svg" alt="Pastel kawaii welcome banner" width="100%" />
+<img src="./banner.svg" alt="Pastel kawaii welcome banner" width="100%" />
 
 ### 🌷 Hi there! I'm Nam 🌷
 
@@ -8,11 +8,11 @@
 
 🌱 Learning something new every day &nbsp;·&nbsp; 🧋 Fueled by curiosity &nbsp;·&nbsp; ✨ Building with care
 
-<img src="./profile_assets/divider.svg" alt="Cute pastel divider" width="90%" />
+<img src="./divider.svg" alt="Cute pastel divider" width="90%" />
 
 ### 🐾 About my little world
 
-<img src="./profile_assets/coding-cat.svg" alt="A cute cat coding on a laptop" width="480" />
+<img src="./coding-cat.svg" alt="A cute cat coding on a laptop" width="480" />
 
 💻 I enjoy making useful, friendly software.  
 🎨 I love clean interfaces and playful details.  
