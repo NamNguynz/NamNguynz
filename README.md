@@ -28,13 +28,44 @@
 
 <img src="./divider.svg" alt="Cute pastel divider" width="90%" />
 
-### 🧸 Featured little project
+### 🧸 Featured Little Projects
 
-<a href="https://github.com/NamNguynz/SpendWiseApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NamNguynz&repo=SpendWiseApp&theme=default&hide_border=true" alt="SpendWiseApp repository card" /></a>
+A little collection of projects I've built with curiosity, creativity, and lots of ☕.
 
-**💚 SpendWiseApp** · A project I'm building and learning from.
+<br>
+
+### 💚 SpendWiseApp
+
+<a href="https://github.com/NamNguynz/SpendWiseApp">
+  <img
+    src="https://github-readme-stats.vercel.app/api/pin/?username=NamNguynz&repo=SpendWiseApp&theme=default&hide_border=true"
+    alt="SpendWiseApp repository card"
+  />
+</a>
+
+🌱 A little project I'm building, exploring, and learning from.
 
 [🌼 Explore SpendWiseApp](https://github.com/NamNguynz/SpendWiseApp)
+
+<br>
+
+### 🐾 Tiny Tails Café
+
+<a href="https://github.com/NamNguynz/TinyTailsCafe">
+  <img
+    src="https://github-readme-stats.vercel.app/api/pin/?username=NamNguynz&repo=TinyTailsCafe&theme=default&hide_border=true"
+    alt="Tiny Tails Café repository card"
+  />
+</a>
+
+🎮 A cozy pixel-art restaurant simulation game inspired by
+Papa Louie and Animal Restaurant.
+
+🛠️ **Tech Stack:** C# · Godot.NET · SQLite
+
+[🌷 Explore Tiny Tails Café](https://github.com/NamNguynz/TinyTailsCafe)
+
+<br>
 
 ### 📊 My coding garden
 
